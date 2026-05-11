@@ -1,0 +1,24 @@
+alfabeto = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+texto = input("Digite uma mensagem").upper
+modo = input("Escolha a opção: ")
+
+
+for caractere in texto:
+    if caractere in alfabeto:
+        posicao = alfabeto.find(caractere)
+        
+        
+        if modo == 'E': 
+            nova_posicao = (posicao + 3) % len(alfabeto)
+        
+        
+        
+        elif modo == 'D': 
+            nova_posicao = (posicao - 3) % len(alfabeto)
+        resultado += alfabeto[nova_posicao]
+    
+    else:
+        resultado += caractere
+
+print(f"Resultado: {resultado}")
+
